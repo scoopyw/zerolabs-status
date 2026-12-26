@@ -1,0 +1,18 @@
+[
+  {
+    "id": "website",
+    "group": "Zerolabs",
+    "name": "Website",
+    "about": "zerolabs.gg: games, test nights and studios",
+    "url": "https://zerolabs.gg/",
+    "expect": "200"
+  },
+  {
+    "id": "signin",
+    "group": "Zerolabs",
+    "name": "Sign-in",
+    "about": "Signing in with a Clippy account",
+    "url": "https://zerolabs.gg/sign-in",
+    "expect": "200"
+  }
+]
