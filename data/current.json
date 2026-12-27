@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-27T10:20:30.732Z",
+  "checkedAt": "2026-12-27T10:25:30.577Z",
   "services": [
     {
       "id": "website",
-      "status": "down",
-      "code": 0,
-      "ms": 15001,
-      "why": "no answer in 15 s",
-      "since": "2026-12-27T10:20:30.732Z",
-      "fails": 1
+      "status": "up",
+      "code": 200,
+      "ms": 482,
+      "why": "",
+      "since": "2026-12-27T10:25:30.577Z",
+      "fails": 0
     },
     {
       "id": "signin",
-      "status": "down",
-      "code": 0,
-      "ms": 15000,
-      "why": "no answer in 15 s",
-      "since": "2026-12-27T10:20:30.732Z",
-      "fails": 1
+      "status": "up",
+      "code": 200,
+      "ms": 1755,
+      "why": "",
+      "since": "2026-12-27T10:25:30.577Z",
+      "fails": 0
     }
   ]
 }
