@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-30T19:50:31.221Z",
+  "checkedAt": "2026-12-30T19:55:30.637Z",
   "services": [
     {
       "id": "website",
       "status": "up",
       "code": 200,
-      "ms": 635,
+      "ms": 574,
       "why": "",
       "since": "2026-12-27T10:25:30.577Z",
       "fails": 0
@@ -14,7 +14,7 @@
       "id": "signin",
       "status": "up",
       "code": 200,
-      "ms": 617,
+      "ms": 557,
       "why": "",
       "since": "2026-12-27T10:25:30.577Z",
       "fails": 0
